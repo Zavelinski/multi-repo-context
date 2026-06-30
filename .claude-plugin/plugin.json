@@ -1,0 +1,19 @@
+{
+  "name": "multi-repo-context",
+  "version": "0.1.0",
+  "description": "Declare a set of repos in scope and how they relate, then give the agent a scope manifest so it knows which repos exist, their roles, and their boundaries. Pairs with the recall MCP for cross-repo memory.",
+  "author": {
+    "name": "Gabriel Zavelinski"
+  },
+  "homepage": "https://github.com/Zavelinski/multi-repo-context",
+  "repository": "https://github.com/Zavelinski/multi-repo-context",
+  "license": "MIT",
+  "keywords": [
+    "multi-repo",
+    "monorepo",
+    "context",
+    "scope",
+    "claude-code",
+    "recall"
+  ]
+}

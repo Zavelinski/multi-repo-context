@@ -1,0 +1,22 @@
+{
+  "name": "multi-repo-context",
+  "owner": {
+    "name": "Gabriel Zavelinski"
+  },
+  "metadata": {
+    "description": "Marketplace hosting the multi-repo-context plugin."
+  },
+  "plugins": [
+    {
+      "name": "multi-repo-context",
+      "description": "Declare a set of repos in scope and their relationships; give the agent a scope manifest. Pairs with recall.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Gabriel Zavelinski"
+      },
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/Zavelinski/multi-repo-context"
+    }
+  ]
+}
